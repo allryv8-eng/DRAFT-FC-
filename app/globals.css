@@ -1,0 +1,4 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body{font-family:"Trebuchet MS",system-ui,sans-serif;background:radial-gradient(circle at 50% -10%,#14532d,#020617 60%)}
